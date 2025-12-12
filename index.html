@@ -1,19 +1,63 @@
 <!DOCTYPE html>
 <html>
-    <head>
-        <meta charset="utf-8">
-        <title>workshop html</title>
-    </head>
-    <body>
-        <h1>hello world</h1>
-        <h2>hello world</h2>
-        <h3>hello world</h3>
-        <h4>hello world</h4>
-        <h5>hello world</h5>
-        <h6>hello world</h6>
-        <img src="./nature.avif" alt="nature" width="400px">
-        <br>
-        <hr>
-        <iframe width="927" height="522" src="https://www.youtube.com/embed/salY_Sm6mv4" title="HTML in 5 minutes" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-    </body>
+	<head>
+		<title>Portfolio</title>
+		<meta charset="utf-8" />
+	</head>
+	<body>
+		<!-- Header part -->
+		<header>
+			<nav>
+				<img width="100px" src="./logo.avif" alt="logo" />
+				<a href="#home">Home</a>
+				<a href="#about">About</a>
+				<a href="#contact">Contact</a>
+			</nav> 
+		</header>
+		<!-- Main part -->
+		<main>
+			<!-- About section -->
+			<section id="about">
+				<h1><b>About</b></h1>
+				<h2>User developer</h2>
+				<h3>Web developer FullStack Javascript</h3>
+				<p>
+					Lorem ipsum dolor sit, amet consectetur adipisicing elit. Doloremque
+					pariatur sed dolores accusantium ratione laborum dicta placeat atque
+					consectetur illo obcaecati nesciunt optio veniam molestias id,
+					laboriosam dolore, consequatur dignissimos. Lorem ipsum dolor sit amet
+					consectetur adipisicing elit. Ea in reiciendis, magni soluta
+					consectetur quaerat dolores architecto voluptatum, obcaecati ipsum
+					sequi sapiente! Vel vero officiis, nesciunt culpa adipisci quidem ex.
+				</p>
+				<img src="./developer.jpg" alt="web developer" />
+			</section>
+			<!-- Contact section -->
+			<section id="contact">
+				<h1><b>Contact</b></h1>
+				<form>
+					<label>Name</label>
+					<input type="text" placeholder="Enter your name ..." />
+					<br />
+					<label>Email</label>
+					<input type="email" placeholder="Enter your email ..." />
+					<br />
+					<label>Date</label>
+					<input type="date" placeholder="Enter your date ..." />
+					<br />
+					<label>Password</label>
+					<input type="password" placeholder="Enter your password ..." />
+					<br />
+					<button>Submit</button>
+				</form>
+			</section>
+		</main>
+		<!-- Footer part -->
+		<footer>
+			<a href="#home">Home</a>
+			<a href="#about">About</a>
+			<a href="#contact">Contact</a>
+			<p>Copy right © Gomycode 2025</p>
+		</footer>
+	</body>
 </html>
